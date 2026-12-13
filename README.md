@@ -143,6 +143,7 @@
 | [0002-add-two-numbers](https://github.com/Sam-X-Dev/leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Sam-X-Dev/leetcode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Sam-X-Dev/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Sam-X-Dev/leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sam-X-Dev/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/Sam-X-Dev/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/Sam-X-Dev/leetcode/tree/master/0172-factorial-trailing-zeroes) |
@@ -190,6 +191,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/Sam-X-Dev/leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Sam-X-Dev/leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Sam-X-Dev/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sam-X-Dev/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Sam-X-Dev/leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
@@ -203,6 +205,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Sam-X-Dev/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Sam-X-Dev/leetcode/tree/master/0509-fibonacci-number) |
 ## Simulation
 |  |
