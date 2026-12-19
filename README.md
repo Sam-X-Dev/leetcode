@@ -24,6 +24,7 @@
 | [0022-generate-parentheses](https://github.com/Sam-X-Dev/leetcode/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/Sam-X-Dev/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Sam-X-Dev/leetcode/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/Sam-X-Dev/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/Sam-X-Dev/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/Sam-X-Dev/leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Sam-X-Dev/leetcode/tree/master/0383-ransom-note) |
@@ -196,6 +197,7 @@
 | [0053-maximum-subarray](https://github.com/Sam-X-Dev/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Sam-X-Dev/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sam-X-Dev/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/Sam-X-Dev/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Sam-X-Dev/leetcode/tree/master/0198-house-robber) |
 | [0416-partition-equal-subset-sum](https://github.com/Sam-X-Dev/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Sam-X-Dev/leetcode/tree/master/0509-fibonacci-number) |
@@ -410,6 +412,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sam-X-Dev/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Sam-X-Dev/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Sam-X-Dev/leetcode/tree/master/0039-combination-sum) |
+| [0131-palindrome-partitioning](https://github.com/Sam-X-Dev/leetcode/tree/master/0131-palindrome-partitioning) |
 ## Knapsack Problem
 |  |
 | ------- |
