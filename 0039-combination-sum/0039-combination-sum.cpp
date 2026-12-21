@@ -2,33 +2,41 @@
 class Solution {
 public:
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
+
         vector<int> diary;
         vector<vector<int>> res;
 
-        solve(0, 0, diary, res, target, candidates);
+        fun(candidates, candidates.size(), 0, diary, 0, res, target);
 
         return res;
     }
 
-    void solve(int idx, int sum, vector<int>& diary,
-               vector<vector<int>>& res, int target,
-               vector<int>& candidates) {
+    void fun(vector<int>& a, int n, int idx,
+             vector<int>& diary, int sum,
+             vector<vector<int>>& res, int target) {
 
+        // Base case
         if (sum == target) {
             res.push_back(diary);
             return;
         }
 
-        if (idx >= candidates.size() || sum > target) {
+        if (idx >= n || sum > target) {
             return;
         }
 
-        diary.push_back(candidates[idx]);// Pick 
+        // Choice 1: Not pick
+        fun(a, n, idx + 1, diary, sum, res, target);
 
-        solve(idx, sum + candidates[idx], diary, res, target, candidates);
+        // Choice 2: Pick
+        if (sum + a[idx] <= target) {
 
-        diary.pop_back();// Backtrack
+            diary.push_back(a[idx]);
 
-        solve(idx + 1, sum, diary, res, target, candidates);//dont pick
+            fun(a, n, idx, diary, sum + a[idx], res, target);
+
+            // Backtracking
+            diary.pop_back();
+        }
     }
 };
