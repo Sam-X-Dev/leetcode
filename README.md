@@ -56,6 +56,7 @@
 | [0169-majority-element](https://github.com/Sam-X-Dev/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sam-X-Dev/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Sam-X-Dev/leetcode/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Sam-X-Dev/leetcode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Sam-X-Dev/leetcode/tree/master/0217-contains-duplicate) |
 | [0260-single-number-iii](https://github.com/Sam-X-Dev/leetcode/tree/master/0260-single-number-iii) |
@@ -166,6 +167,7 @@
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Sam-X-Dev/leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/Sam-X-Dev/leetcode/tree/master/0867-transpose-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/Sam-X-Dev/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Bit Manipulation
@@ -348,6 +350,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Sam-X-Dev/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sam-X-Dev/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Sam-X-Dev/leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0669-trim-a-binary-search-tree) |
@@ -381,6 +384,7 @@
 | [0100-same-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Sam-X-Dev/leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -421,4 +425,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Sam-X-Dev/leetcode/tree/master/0416-partition-equal-subset-sum) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
