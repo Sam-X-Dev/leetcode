@@ -70,6 +70,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Sam-X-Dev/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Sam-X-Dev/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/Sam-X-Dev/leetcode/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/Sam-X-Dev/leetcode/tree/master/0994-rotting-oranges) |
 | [1207-unique-number-of-occurrences](https://github.com/Sam-X-Dev/leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Sam-X-Dev/leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Sam-X-Dev/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -169,6 +170,7 @@
 | [0059-spiral-matrix-ii](https://github.com/Sam-X-Dev/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/Sam-X-Dev/leetcode/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/Sam-X-Dev/leetcode/tree/master/0994-rotting-oranges) |
 | [2965-find-missing-and-repeated-values](https://github.com/Sam-X-Dev/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Bit Manipulation
 |  |
@@ -385,6 +387,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Sam-X-Dev/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/Sam-X-Dev/leetcode/tree/master/0994-rotting-oranges) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
