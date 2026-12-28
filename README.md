@@ -355,6 +355,7 @@
 | [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Sam-X-Dev/leetcode/tree/master/0547-number-of-provinces) |
 | [0669-trim-a-binary-search-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0669-trim-a-binary-search-tree) |
 ## Binary Tree
 |  |
@@ -387,6 +388,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sam-X-Dev/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Sam-X-Dev/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/Sam-X-Dev/leetcode/tree/master/0547-number-of-provinces) |
 | [0994-rotting-oranges](https://github.com/Sam-X-Dev/leetcode/tree/master/0994-rotting-oranges) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -432,4 +434,9 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Sam-X-Dev/leetcode/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/Sam-X-Dev/leetcode/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Sam-X-Dev/leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
